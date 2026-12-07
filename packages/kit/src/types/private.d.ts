@@ -62,6 +62,7 @@ export namespace Csp {
 		| 'report-sha384'
 		| 'report-sha512';
 	type BaseSource =
+		| '*'
 		| 'self'
 		| 'unsafe-eval'
 		| 'unsafe-hashes'
